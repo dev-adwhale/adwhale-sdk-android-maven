@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.cauly.adapter",
+    "module": "cauly-sdk-uat",
+    "version": "3.5.47.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugVariantUatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "cauly-sdk-uat-3.5.47.3.aar",
+          "url": "cauly-sdk-uat-3.5.47.3.aar",
+          "size": 46264,
+          "sha512": "1ee5d5454fb89b779e743fb1b7eea1299470ace23d7bab0e6cc0a61cb58e47960d1f4304778018df56276287e952a01da10a73940001738eb228b4858fb54498",
+          "sha256": "ceb4f1dd90966bc594ee7bd6a007d8fe78a349b949b04cc1f171a08c3520484b",
+          "sha1": "c93d88a0de0c1a7e09cddd6b25d98b0bb3925d7d",
+          "md5": "54fcf52f0291e0bcdb1197ceb4d6fc90"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugVariantUatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk-uat",
+          "version": {
+            "requires": "2.7.12"
+          }
+        },
+        {
+          "group": "com.fsn.cauly",
+          "module": "cauly-sdk-uat",
+          "version": {
+            "requires": "3.5.47"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.8.9"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "cauly-sdk-uat-3.5.47.3.aar",
+          "url": "cauly-sdk-uat-3.5.47.3.aar",
+          "size": 46264,
+          "sha512": "1ee5d5454fb89b779e743fb1b7eea1299470ace23d7bab0e6cc0a61cb58e47960d1f4304778018df56276287e952a01da10a73940001738eb228b4858fb54498",
+          "sha256": "ceb4f1dd90966bc594ee7bd6a007d8fe78a349b949b04cc1f171a08c3520484b",
+          "sha1": "c93d88a0de0c1a7e09cddd6b25d98b0bb3925d7d",
+          "md5": "54fcf52f0291e0bcdb1197ceb4d6fc90"
+        }
+      ]
+    }
+  ]
+}
