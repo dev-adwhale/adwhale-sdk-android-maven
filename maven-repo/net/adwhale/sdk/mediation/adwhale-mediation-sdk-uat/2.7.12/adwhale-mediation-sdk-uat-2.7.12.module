@@ -26,11 +26,11 @@
         {
           "name": "adwhale-mediation-sdk-uat-2.7.12.aar",
           "url": "adwhale-mediation-sdk-uat-2.7.12.aar",
-          "size": 269118,
-          "sha512": "0b5fbc53eab7e5990e765e2bc253b81ad02bb5aad337aef4c71cadc924bd629c9c4716eb27f6289d0e1775b2c78ed7b48e8c3e8f6d33e7c9322bb88cdaa528de",
-          "sha256": "080ef76a6d52c6d58623864bc0a10468d7a9d851509271811d5ae934f7767fd6",
-          "sha1": "67340eab2f6827a7ff08272e5ef9cc4df9e6e87a",
-          "md5": "923943d5a35a351bbb86d3b874d25e7a"
+          "size": 342929,
+          "sha512": "0eae971abee9c350c2d73e7f29ca83f5c5f5e0b2a973b3087d2ba2213f8dddda71c35fad4cfd221a28acafb0d4f194fd40898b8830de1f23b20f1fcecf6d92b4",
+          "sha256": "9a825ab64ea7ec78f3819757bba2e1dd4f0de29c484a35bcceb4f3d45e448de7",
+          "sha1": "46c53d195c9b3e9c98f6f39827ce8e9b28547562",
+          "md5": "5de1590a0d4edc37250183f0c5c1db35"
         }
       ]
     },
@@ -125,11 +125,11 @@
         {
           "name": "adwhale-mediation-sdk-uat-2.7.12.aar",
           "url": "adwhale-mediation-sdk-uat-2.7.12.aar",
-          "size": 269118,
-          "sha512": "0b5fbc53eab7e5990e765e2bc253b81ad02bb5aad337aef4c71cadc924bd629c9c4716eb27f6289d0e1775b2c78ed7b48e8c3e8f6d33e7c9322bb88cdaa528de",
-          "sha256": "080ef76a6d52c6d58623864bc0a10468d7a9d851509271811d5ae934f7767fd6",
-          "sha1": "67340eab2f6827a7ff08272e5ef9cc4df9e6e87a",
-          "md5": "923943d5a35a351bbb86d3b874d25e7a"
+          "size": 342929,
+          "sha512": "0eae971abee9c350c2d73e7f29ca83f5c5f5e0b2a973b3087d2ba2213f8dddda71c35fad4cfd221a28acafb0d4f194fd40898b8830de1f23b20f1fcecf6d92b4",
+          "sha256": "9a825ab64ea7ec78f3819757bba2e1dd4f0de29c484a35bcceb4f3d45e448de7",
+          "sha1": "46c53d195c9b3e9c98f6f39827ce8e9b28547562",
+          "md5": "5de1590a0d4edc37250183f0c5c1db35"
         }
       ]
     }
