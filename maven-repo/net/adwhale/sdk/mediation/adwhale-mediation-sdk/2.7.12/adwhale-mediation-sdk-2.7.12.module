@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.mediation",
+    "module": "adwhale-mediation-sdk",
+    "version": "2.7.12",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "realReleaseVariantRealReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "adwhale-mediation-sdk-2.7.12.aar",
+          "url": "adwhale-mediation-sdk-2.7.12.aar",
+          "size": 267817,
+          "sha512": "6a17e44f7f71ccac0c16c06d24ca1b123d274f22f65b78fea7a61f87f5bec7e3a2c1cc0c0a8777cdda5b02b4086592e3a080db9e9d3d5f86828b9c669047468a",
+          "sha256": "de3bdad6578c55f2c4d1171228d0b91a50a2367c08a14670edba252827df84d1",
+          "sha1": "c67e347f419f824635a3cc9e0e76d5866a46c9b0",
+          "md5": "9af36cb78bda51bc72bf81b1a08abc5b"
+        }
+      ]
+    },
+    {
+      "name": "realReleaseVariantRealReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk",
+          "version": {
+            "requires": "2.7.12"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.3.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "com.jakewharton",
+          "module": "butterknife",
+          "version": {
+            "requires": "10.2.3"
+          }
+        },
+        {
+          "group": "androidx.multidex",
+          "module": "multidex-instrumentation",
+          "version": {
+            "requires": "2.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "adapter-rxjava3",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "io.reactivex.rxjava3",
+          "module": "rxandroid",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "io.reactivex.rxjava3",
+          "module": "rxjava",
+          "version": {
+            "requires": "3.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adwhale-mediation-sdk-2.7.12.aar",
+          "url": "adwhale-mediation-sdk-2.7.12.aar",
+          "size": 267817,
+          "sha512": "6a17e44f7f71ccac0c16c06d24ca1b123d274f22f65b78fea7a61f87f5bec7e3a2c1cc0c0a8777cdda5b02b4086592e3a080db9e9d3d5f86828b9c669047468a",
+          "sha256": "de3bdad6578c55f2c4d1171228d0b91a50a2367c08a14670edba252827df84d1",
+          "sha1": "c67e347f419f824635a3cc9e0e76d5866a46c9b0",
+          "md5": "9af36cb78bda51bc72bf81b1a08abc5b"
+        }
+      ]
+    }
+  ]
+}
