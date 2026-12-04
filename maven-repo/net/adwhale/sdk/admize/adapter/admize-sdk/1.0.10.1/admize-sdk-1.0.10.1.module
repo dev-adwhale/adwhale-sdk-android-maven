@@ -1,0 +1,74 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.admize.adapter",
+    "module": "admize-sdk",
+    "version": "1.0.10.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "realReleaseVariantRealReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "admize-sdk-1.0.10.1.aar",
+          "url": "admize-sdk-1.0.10.1.aar",
+          "size": 31479,
+          "sha512": "76536516f9a6edf04522c19ebabce26f9bea87a1a33439c17c12835ef93886fca63eb996e4d075408d0830b5e16de12283d2d928b35d8e5c6e10916e393dd9c4",
+          "sha256": "82272104727c1364ebc4bbb6051c8fd9af823f03ab4896e63b8ad83bee271839",
+          "sha1": "bc84dbcbe345ccab6996eed89de46c3a66ede946",
+          "md5": "e72a80416ee8eea7bc55b6249da86d66"
+        }
+      ]
+    },
+    {
+      "name": "realReleaseVariantRealReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk",
+          "version": {
+            "requires": "2.7.12"
+          }
+        },
+        {
+          "group": "io.admize.sdk.android",
+          "module": "admize-sdk-android",
+          "version": {
+            "requires": "1.0.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "admize-sdk-1.0.10.1.aar",
+          "url": "admize-sdk-1.0.10.1.aar",
+          "size": 31479,
+          "sha512": "76536516f9a6edf04522c19ebabce26f9bea87a1a33439c17c12835ef93886fca63eb996e4d075408d0830b5e16de12283d2d928b35d8e5c6e10916e393dd9c4",
+          "sha256": "82272104727c1364ebc4bbb6051c8fd9af823f03ab4896e63b8ad83bee271839",
+          "sha1": "bc84dbcbe345ccab6996eed89de46c3a66ede946",
+          "md5": "e72a80416ee8eea7bc55b6249da86d66"
+        }
+      ]
+    }
+  ]
+}
