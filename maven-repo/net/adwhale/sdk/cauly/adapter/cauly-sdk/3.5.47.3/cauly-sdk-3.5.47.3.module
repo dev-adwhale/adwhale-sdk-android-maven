@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.cauly.adapter",
+    "module": "cauly-sdk",
+    "version": "3.5.47.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "realReleaseVariantRealReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "cauly-sdk-3.5.47.3.aar",
+          "url": "cauly-sdk-3.5.47.3.aar",
+          "size": 42545,
+          "sha512": "f58102943fcf90e469314859602d2b2456305957f0a50b495d8377a5d3344a3869ca7e6cbbf11620e3a1ec70cc90a28421ed34645496895ac4ec45eccfeddbae",
+          "sha256": "32ad23edb5fca8e91728bcc3aca746d9966aa827205a8258b883c8eff8f174be",
+          "sha1": "3c50a195d084965866d2ce8415862ba124cb366f",
+          "md5": "a4b5cecf0c615e16f0966bfde12dd004"
+        }
+      ]
+    },
+    {
+      "name": "realReleaseVariantRealReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk",
+          "version": {
+            "requires": "2.7.12"
+          }
+        },
+        {
+          "group": "com.fsn.cauly",
+          "module": "cauly-sdk",
+          "version": {
+            "requires": "3.5.47"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.8.9"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "cauly-sdk-3.5.47.3.aar",
+          "url": "cauly-sdk-3.5.47.3.aar",
+          "size": 42545,
+          "sha512": "f58102943fcf90e469314859602d2b2456305957f0a50b495d8377a5d3344a3869ca7e6cbbf11620e3a1ec70cc90a28421ed34645496895ac4ec45eccfeddbae",
+          "sha256": "32ad23edb5fca8e91728bcc3aca746d9966aa827205a8258b883c8eff8f174be",
+          "sha1": "3c50a195d084965866d2ce8415862ba124cb366f",
+          "md5": "a4b5cecf0c615e16f0966bfde12dd004"
+        }
+      ]
+    }
+  ]
+}
