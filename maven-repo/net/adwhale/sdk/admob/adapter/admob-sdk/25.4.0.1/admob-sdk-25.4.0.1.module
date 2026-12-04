@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.admob.adapter",
+    "module": "admob-sdk",
+    "version": "25.4.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "realReleaseVariantRealReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "admob-sdk-25.4.0.1.aar",
+          "url": "admob-sdk-25.4.0.1.aar",
+          "size": 165970,
+          "sha512": "89203419819f1b885c3ad86ffefe6623f3c009d806fb802ffe0abd28712d6a30450b2b5a59e79a42450b049aaf6a1abecfe0d823359dda7ed5f140f4b38c8adb",
+          "sha256": "0ea286031e017adc9a7ac5a5e96566d60068868a7a746c1082d91deb369c2cfc",
+          "sha1": "4689c1b972e14f0e2285f0c1980f902bb07b7748",
+          "md5": "a0f367b161e77307151ecfb44ae7c40e"
+        }
+      ]
+    },
+    {
+      "name": "realReleaseVariantRealReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk",
+          "version": {
+            "requires": "2.7.12"
+          }
+        },
+        {
+          "group": "net.adwhale.sdk.cauly.adapter",
+          "module": "cauly-sdk",
+          "version": {
+            "requires": "3.5.47.3"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads",
+          "version": {
+            "requires": "25.4.0"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.1.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "admob-sdk-25.4.0.1.aar",
+          "url": "admob-sdk-25.4.0.1.aar",
+          "size": 165970,
+          "sha512": "89203419819f1b885c3ad86ffefe6623f3c009d806fb802ffe0abd28712d6a30450b2b5a59e79a42450b049aaf6a1abecfe0d823359dda7ed5f140f4b38c8adb",
+          "sha256": "0ea286031e017adc9a7ac5a5e96566d60068868a7a746c1082d91deb369c2cfc",
+          "sha1": "4689c1b972e14f0e2285f0c1980f902bb07b7748",
+          "md5": "a0f367b161e77307151ecfb44ae7c40e"
+        }
+      ]
+    }
+  ]
+}
