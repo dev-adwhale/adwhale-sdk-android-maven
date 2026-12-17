@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.core",
+    "module": "adwhale-core-sdk-uat",
+    "version": "2.7.13",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugVariantUatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "adwhale-core-sdk-uat-2.7.13.aar",
+          "url": "adwhale-core-sdk-uat-2.7.13.aar",
+          "size": 55862,
+          "sha512": "bbb6a5e78480fd2b67836babd1469275fbe97afbbd03724dca8cf49a7fb3d9500b46e1ca5a5d4e1879ecaf50b8381f03505224c2f511a5efcfbcef549bffa3f7",
+          "sha256": "d0933e696c34f6e8d2352e40fd3542bc3116a10e0214015ede9e122c315e405a",
+          "sha1": "531ae5d66c0f23635192e146b9da99491899dfb7",
+          "md5": "dede835105352730c7dbd3ce92b0836e"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugVariantUatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "18.0.1"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-appset",
+          "version": {
+            "requires": "16.0.2"
+          }
+        },
+        {
+          "group": "com.google.android.ump",
+          "module": "user-messaging-platform",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "androidx.preference",
+          "module": "preference",
+          "version": {
+            "requires": "1.2.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adwhale-core-sdk-uat-2.7.13.aar",
+          "url": "adwhale-core-sdk-uat-2.7.13.aar",
+          "size": 55862,
+          "sha512": "bbb6a5e78480fd2b67836babd1469275fbe97afbbd03724dca8cf49a7fb3d9500b46e1ca5a5d4e1879ecaf50b8381f03505224c2f511a5efcfbcef549bffa3f7",
+          "sha256": "d0933e696c34f6e8d2352e40fd3542bc3116a10e0214015ede9e122c315e405a",
+          "sha1": "531ae5d66c0f23635192e146b9da99491899dfb7",
+          "md5": "dede835105352730c7dbd3ce92b0836e"
+        }
+      ]
+    }
+  ]
+}
