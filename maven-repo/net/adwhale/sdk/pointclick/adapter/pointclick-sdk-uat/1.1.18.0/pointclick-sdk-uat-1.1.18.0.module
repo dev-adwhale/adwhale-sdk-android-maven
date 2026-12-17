@@ -1,0 +1,74 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.pointclick.adapter",
+    "module": "pointclick-sdk-uat",
+    "version": "1.1.18.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugVariantUatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "pointclick-sdk-uat-1.1.18.0.aar",
+          "url": "pointclick-sdk-uat-1.1.18.0.aar",
+          "size": 4728,
+          "sha512": "e61560179dbaaabf39be4d208da638e3ff4eb9d7885f7289e1d2ea859c2ac84f7f26802391ba97387a97b4e29f36232e57eea111a157486bd0ca1d8b00dcb560",
+          "sha256": "1e7f328c4e71f59322278e2d2ec638eea9f66f35d0b8a8f471364f96c9da974c",
+          "sha1": "2db322bba25e61e179898feff7bc25f85d7f9ae2",
+          "md5": "fc979a0a358a38944b16855c6a8b4a36"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugVariantUatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk-uat",
+          "version": {
+            "requires": "2.7.13"
+          }
+        },
+        {
+          "group": "kr.co.pointclick.sdk.offerwall",
+          "module": "pointclick-sdk-offerwall-test",
+          "version": {
+            "requires": "1.1.18"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pointclick-sdk-uat-1.1.18.0.aar",
+          "url": "pointclick-sdk-uat-1.1.18.0.aar",
+          "size": 4728,
+          "sha512": "e61560179dbaaabf39be4d208da638e3ff4eb9d7885f7289e1d2ea859c2ac84f7f26802391ba97387a97b4e29f36232e57eea111a157486bd0ca1d8b00dcb560",
+          "sha256": "1e7f328c4e71f59322278e2d2ec638eea9f66f35d0b8a8f471364f96c9da974c",
+          "sha1": "2db322bba25e61e179898feff7bc25f85d7f9ae2",
+          "md5": "fc979a0a358a38944b16855c6a8b4a36"
+        }
+      ]
+    }
+  ]
+}
