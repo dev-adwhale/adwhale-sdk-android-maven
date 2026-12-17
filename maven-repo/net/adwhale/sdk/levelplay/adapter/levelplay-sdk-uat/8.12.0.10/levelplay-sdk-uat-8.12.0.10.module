@@ -1,0 +1,74 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.levelplay.adapter",
+    "module": "levelplay-sdk-uat",
+    "version": "8.12.0.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugVariantUatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "levelplay-sdk-uat-8.12.0.10.aar",
+          "url": "levelplay-sdk-uat-8.12.0.10.aar",
+          "size": 57774,
+          "sha512": "9b66f78ee1d2550f0a26ebb9b51b16f206772ce4e054ff1beda4ae241976aeb9ce6a524e80ab88369aa7ca4ae95e3ecb4c7c7e08adbf42e16431782ac1abc55c",
+          "sha256": "8707d0523f8528bf6d5a60a0e463df45612041a591af1a8475bf43ef76da4634",
+          "sha1": "e34a154e02ab6e95b3cdd602ed67108a46c2a58e",
+          "md5": "f87e628b200009b60569f5432330acbf"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugVariantUatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk-uat",
+          "version": {
+            "requires": "2.7.13"
+          }
+        },
+        {
+          "group": "com.unity3d.ads-mediation",
+          "module": "mediation-sdk",
+          "version": {
+            "requires": "8.12.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "levelplay-sdk-uat-8.12.0.10.aar",
+          "url": "levelplay-sdk-uat-8.12.0.10.aar",
+          "size": 57774,
+          "sha512": "9b66f78ee1d2550f0a26ebb9b51b16f206772ce4e054ff1beda4ae241976aeb9ce6a524e80ab88369aa7ca4ae95e3ecb4c7c7e08adbf42e16431782ac1abc55c",
+          "sha256": "8707d0523f8528bf6d5a60a0e463df45612041a591af1a8475bf43ef76da4634",
+          "sha1": "e34a154e02ab6e95b3cdd602ed67108a46c2a58e",
+          "md5": "f87e628b200009b60569f5432330acbf"
+        }
+      ]
+    }
+  ]
+}
