@@ -26,11 +26,11 @@
         {
           "name": "pointclick-sdk-uat-1.1.18.0.aar",
           "url": "pointclick-sdk-uat-1.1.18.0.aar",
-          "size": 4728,
-          "sha512": "e61560179dbaaabf39be4d208da638e3ff4eb9d7885f7289e1d2ea859c2ac84f7f26802391ba97387a97b4e29f36232e57eea111a157486bd0ca1d8b00dcb560",
-          "sha256": "1e7f328c4e71f59322278e2d2ec638eea9f66f35d0b8a8f471364f96c9da974c",
-          "sha1": "2db322bba25e61e179898feff7bc25f85d7f9ae2",
-          "md5": "fc979a0a358a38944b16855c6a8b4a36"
+          "size": 5014,
+          "sha512": "cab78a809a6ff497d372e547b642db8215272fd66e285fde4ecd93825e49798f99403ec77b464ec59f349348344775bd47794dd78793aa2aea10d828330677d9",
+          "sha256": "2ebbf88cec68fde336dfcb3def52203ecee3de8cf1d5eb168bee44b4cbe61b5b",
+          "sha1": "cc01393be2f6c100509f1295041c7214a64065a0",
+          "md5": "a7ef684d85eb0c351de4bf97c36acb34"
         }
       ]
     },
@@ -68,11 +68,11 @@
         {
           "name": "pointclick-sdk-uat-1.1.18.0.aar",
           "url": "pointclick-sdk-uat-1.1.18.0.aar",
-          "size": 4728,
-          "sha512": "e61560179dbaaabf39be4d208da638e3ff4eb9d7885f7289e1d2ea859c2ac84f7f26802391ba97387a97b4e29f36232e57eea111a157486bd0ca1d8b00dcb560",
-          "sha256": "1e7f328c4e71f59322278e2d2ec638eea9f66f35d0b8a8f471364f96c9da974c",
-          "sha1": "2db322bba25e61e179898feff7bc25f85d7f9ae2",
-          "md5": "fc979a0a358a38944b16855c6a8b4a36"
+          "size": 5014,
+          "sha512": "cab78a809a6ff497d372e547b642db8215272fd66e285fde4ecd93825e49798f99403ec77b464ec59f349348344775bd47794dd78793aa2aea10d828330677d9",
+          "sha256": "2ebbf88cec68fde336dfcb3def52203ecee3de8cf1d5eb168bee44b4cbe61b5b",
+          "sha1": "cc01393be2f6c100509f1295041c7214a64065a0",
+          "md5": "a7ef684d85eb0c351de4bf97c36acb34"
         }
       ]
     }
