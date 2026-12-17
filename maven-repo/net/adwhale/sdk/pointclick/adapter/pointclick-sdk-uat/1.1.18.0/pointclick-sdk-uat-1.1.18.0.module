@@ -55,7 +55,13 @@
           "module": "pointclick-sdk-offerwall-test",
           "version": {
             "requires": "1.1.18"
-          }
+          },
+          "excludes": [
+            {
+              "group": "com.jakewharton.rxbinding2",
+              "module": "*"
+            }
+          ]
         }
       ],
       "files": [
