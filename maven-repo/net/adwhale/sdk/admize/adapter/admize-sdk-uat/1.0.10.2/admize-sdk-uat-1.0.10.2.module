@@ -1,0 +1,74 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.admize.adapter",
+    "module": "admize-sdk-uat",
+    "version": "1.0.10.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugVariantUatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "admize-sdk-uat-1.0.10.2.aar",
+          "url": "admize-sdk-uat-1.0.10.2.aar",
+          "size": 36297,
+          "sha512": "4f7546957f802b137203e8ba149094b14579bb844a7edd7c43c248f3124f88582fb34ec0c10c0d9770a23a0a76e2f1dfc188def5d3408ba6589b054a930bbb24",
+          "sha256": "f368b269725d6956b139b1b645dd8ba7db9b056db389353bc0ba733617e3f7e2",
+          "sha1": "b93719135cd343e09d86aed578047ec0cb87e66e",
+          "md5": "4127353daf98dafda76b6e92a8233dbb"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugVariantUatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk-uat",
+          "version": {
+            "requires": "2.7.13"
+          }
+        },
+        {
+          "group": "io.admize.sdk.android",
+          "module": "admize-sdk-android-uat",
+          "version": {
+            "requires": "1.0.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "admize-sdk-uat-1.0.10.2.aar",
+          "url": "admize-sdk-uat-1.0.10.2.aar",
+          "size": 36297,
+          "sha512": "4f7546957f802b137203e8ba149094b14579bb844a7edd7c43c248f3124f88582fb34ec0c10c0d9770a23a0a76e2f1dfc188def5d3408ba6589b054a930bbb24",
+          "sha256": "f368b269725d6956b139b1b645dd8ba7db9b056db389353bc0ba733617e3f7e2",
+          "sha1": "b93719135cd343e09d86aed578047ec0cb87e66e",
+          "md5": "4127353daf98dafda76b6e92a8233dbb"
+        }
+      ]
+    }
+  ]
+}
