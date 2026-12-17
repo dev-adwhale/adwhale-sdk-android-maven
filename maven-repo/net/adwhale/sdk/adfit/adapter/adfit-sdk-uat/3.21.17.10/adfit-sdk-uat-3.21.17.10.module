@@ -1,0 +1,74 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.adfit.adapter",
+    "module": "adfit-sdk-uat",
+    "version": "3.21.17.10",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "uatDebugVariantUatDebugApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "adfit-sdk-uat-3.21.17.10.aar",
+          "url": "adfit-sdk-uat-3.21.17.10.aar",
+          "size": 29233,
+          "sha512": "a3dfb16f665954d6abf85835baac5bb41d42fcad4ec37224b6e46d507746ab572b746a3df02adc9374278dabff5c9729f2da92a494b5e2c6bb51a2f62afb4d9f",
+          "sha256": "bd097516f4621e7fd3507396d059307d546f4850020b21aa04b9c9041bfeccb5",
+          "sha1": "72810c2ae11761127ecd753cbde603e914426e3a",
+          "md5": "4e72d3d545c7963b5f00764ff9411593"
+        }
+      ]
+    },
+    {
+      "name": "uatDebugVariantUatDebugRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk-uat",
+          "version": {
+            "requires": "2.7.13"
+          }
+        },
+        {
+          "group": "com.kakao.adfit",
+          "module": "ads-base",
+          "version": {
+            "requires": "3.21.17"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "adfit-sdk-uat-3.21.17.10.aar",
+          "url": "adfit-sdk-uat-3.21.17.10.aar",
+          "size": 29233,
+          "sha512": "a3dfb16f665954d6abf85835baac5bb41d42fcad4ec37224b6e46d507746ab572b746a3df02adc9374278dabff5c9729f2da92a494b5e2c6bb51a2f62afb4d9f",
+          "sha256": "bd097516f4621e7fd3507396d059307d546f4850020b21aa04b9c9041bfeccb5",
+          "sha1": "72810c2ae11761127ecd753cbde603e914426e3a",
+          "md5": "4e72d3d545c7963b5f00764ff9411593"
+        }
+      ]
+    }
+  ]
+}
