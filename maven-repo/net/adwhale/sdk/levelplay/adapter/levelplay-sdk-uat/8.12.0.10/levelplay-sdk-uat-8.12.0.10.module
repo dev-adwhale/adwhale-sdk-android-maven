@@ -26,11 +26,11 @@
         {
           "name": "levelplay-sdk-uat-8.12.0.10.aar",
           "url": "levelplay-sdk-uat-8.12.0.10.aar",
-          "size": 57774,
-          "sha512": "9b66f78ee1d2550f0a26ebb9b51b16f206772ce4e054ff1beda4ae241976aeb9ce6a524e80ab88369aa7ca4ae95e3ecb4c7c7e08adbf42e16431782ac1abc55c",
-          "sha256": "8707d0523f8528bf6d5a60a0e463df45612041a591af1a8475bf43ef76da4634",
-          "sha1": "e34a154e02ab6e95b3cdd602ed67108a46c2a58e",
-          "md5": "f87e628b200009b60569f5432330acbf"
+          "size": 58193,
+          "sha512": "9fc63fedd7229d02016fb9534682e79814330480b78b98a51a8258ce65b6fbce00e64aab3a34bd09c1fb14abf38c5c391ff77219b796220464b1739d95d8d069",
+          "sha256": "3c22df5f26406e7d738af105a2050a89ab8243be995dd66a20f3cf3b5ed55558",
+          "sha1": "9fc2e64fd7ec3f6521b55be73110ce31011a3e22",
+          "md5": "19bc97527c9be79fe6dd6a08d367cbd0"
         }
       ]
     },
@@ -62,11 +62,11 @@
         {
           "name": "levelplay-sdk-uat-8.12.0.10.aar",
           "url": "levelplay-sdk-uat-8.12.0.10.aar",
-          "size": 57774,
-          "sha512": "9b66f78ee1d2550f0a26ebb9b51b16f206772ce4e054ff1beda4ae241976aeb9ce6a524e80ab88369aa7ca4ae95e3ecb4c7c7e08adbf42e16431782ac1abc55c",
-          "sha256": "8707d0523f8528bf6d5a60a0e463df45612041a591af1a8475bf43ef76da4634",
-          "sha1": "e34a154e02ab6e95b3cdd602ed67108a46c2a58e",
-          "md5": "f87e628b200009b60569f5432330acbf"
+          "size": 58193,
+          "sha512": "9fc63fedd7229d02016fb9534682e79814330480b78b98a51a8258ce65b6fbce00e64aab3a34bd09c1fb14abf38c5c391ff77219b796220464b1739d95d8d069",
+          "sha256": "3c22df5f26406e7d738af105a2050a89ab8243be995dd66a20f3cf3b5ed55558",
+          "sha1": "9fc2e64fd7ec3f6521b55be73110ce31011a3e22",
+          "md5": "19bc97527c9be79fe6dd6a08d367cbd0"
         }
       ]
     }
