@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "net.adwhale.sdk.pointclick.adapter",
+    "module": "pointclick-sdk",
+    "version": "1.1.18.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "realReleaseVariantRealReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "pointclick-sdk-1.1.18.0.aar",
+          "url": "pointclick-sdk-1.1.18.0.aar",
+          "size": 4074,
+          "sha512": "d2742838e3c2f083f91166796ff4762c2c8cc16ac6ad676612764234a26fb35ba8c9e2cf772ec99cc1d3f95facc8efd26531a603f5c8239838f2fcea1823e027",
+          "sha256": "5e8e62ef560433ac91537f360fa7cbd89d3ddd7e7392d2cda341812bd587d315",
+          "sha1": "83eecc06375fb6510a563e367b58c28557281529",
+          "md5": "4059e8ed7d6640da0f75a8e3fe81a49f"
+        }
+      ]
+    },
+    {
+      "name": "realReleaseVariantRealReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.adwhale.sdk.core",
+          "module": "adwhale-core-sdk",
+          "version": {
+            "requires": "2.7.13"
+          }
+        },
+        {
+          "group": "kr.co.pointclick.sdk.offerwall",
+          "module": "pointclick-sdk-offerwall",
+          "version": {
+            "requires": "1.1.18"
+          },
+          "excludes": [
+            {
+              "group": "com.jakewharton.rxbinding2",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "pointclick-sdk-1.1.18.0.aar",
+          "url": "pointclick-sdk-1.1.18.0.aar",
+          "size": 4074,
+          "sha512": "d2742838e3c2f083f91166796ff4762c2c8cc16ac6ad676612764234a26fb35ba8c9e2cf772ec99cc1d3f95facc8efd26531a603f5c8239838f2fcea1823e027",
+          "sha256": "5e8e62ef560433ac91537f360fa7cbd89d3ddd7e7392d2cda341812bd587d315",
+          "sha1": "83eecc06375fb6510a563e367b58c28557281529",
+          "md5": "4059e8ed7d6640da0f75a8e3fe81a49f"
+        }
+      ]
+    }
+  ]
+}
